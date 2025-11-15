@@ -1,0 +1,64 @@
+[
+  {
+    "timestamp": "2025-11-15 23:52:54.938",
+    "level": "INFO",
+    "message": "Starting translation for document 0",
+    "context": {}
+  },
+  {
+    "timestamp": "2025-11-15 23:52:54.939",
+    "level": "INFO",
+    "message": "Structure extraction: 1 paragraphs",
+    "context": {}
+  },
+  {
+    "timestamp": "2025-11-15 23:52:54.939",
+    "level": "INFO",
+    "message": "Preprocessing paragraph 0...",
+    "context": {}
+  },
+  {
+    "timestamp": "2025-11-15 23:52:54.942",
+    "level": "INFO",
+    "message": "Tokenizing paragraph 0...",
+    "context": {}
+  },
+  {
+    "timestamp": "2025-11-15 23:52:54.944",
+    "level": "INFO",
+    "message": "Generating translation for paragraph 0...",
+    "context": {}
+  },
+  {
+    "timestamp": "2025-11-15 23:52:55.079",
+    "level": "ERROR",
+    "message": "Paragraph 0: 'NoneType' object has no attribute 'shape'",
+    "context": {
+      "type": "AttributeError"
+    }
+  },
+  {
+    "timestamp": "2025-11-15 23:52:55.080",
+    "level": "INFO",
+    "message": "Structure reconstruction successful",
+    "context": {}
+  },
+  {
+    "timestamp": "2025-11-15 23:52:55.080",
+    "level": "INFO",
+    "message": "Quality metrics computed",
+    "context": {}
+  },
+  {
+    "timestamp": "2025-11-15 23:52:55.081",
+    "level": "INFO",
+    "message": "Document 0: Complete",
+    "context": {}
+  },
+  {
+    "timestamp": "2025-11-15 23:52:55.081",
+    "level": "INFO",
+    "message": "Translation finished",
+    "context": {}
+  }
+]

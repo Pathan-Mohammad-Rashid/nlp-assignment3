@@ -1,0 +1,17 @@
+# Assignment 3 - Enhanced IndicTrans2 Dependencies
+
+# Core ML libraries
+torch>=2.0.0
+transformers>=4.35.0
+IndicTransToolkit>=0.3.0
+
+# UI Framework
+streamlit>=1.28.0
+
+# Data & Processing
+pandas>=1.5.0
+sentencepiece>=0.1.99
+numpy>=1.24.0
+
+# Utilities
+python-dotenv>=1.0.0

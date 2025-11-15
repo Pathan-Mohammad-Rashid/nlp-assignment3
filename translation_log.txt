@@ -1,0 +1,275 @@
+2025-11-15 23:38:01,828 - INFO - Using device: cpu
+2025-11-15 23:38:01,829 - INFO - Loading tokenizer...
+2025-11-15 23:38:01,833 - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-11-15 23:38:02,918 - DEBUG - https://huggingface.co:443 "HEAD /ai4bharat/indictrans2-indic-indic-dist-320M/resolve/main/tokenizer_config.json HTTP/1.1" 200 0
+2025-11-15 23:38:03,197 - DEBUG - https://huggingface.co:443 "HEAD /ai4bharat/indictrans2-indic-indic-dist-320M/resolve/main/tokenization_indictrans.py HTTP/1.1" 200 0
+2025-11-15 23:38:03,810 - INFO - Loading model...
+2025-11-15 23:38:04,041 - DEBUG - https://huggingface.co:443 "HEAD /ai4bharat/indictrans2-indic-indic-dist-320M/resolve/main/config.json HTTP/1.1" 200 0
+2025-11-15 23:38:04,276 - DEBUG - https://huggingface.co:443 "HEAD /ai4bharat/indictrans2-indic-indic-dist-320M/resolve/main/configuration_indictrans.py HTTP/1.1" 200 0
+2025-11-15 23:38:04,657 - DEBUG - https://huggingface.co:443 "HEAD /ai4bharat/indictrans2-indic-indic-dist-320M/resolve/main/modeling_indictrans.py HTTP/1.1" 200 0
+2025-11-15 23:38:04,726 - ERROR - Model loading failed: cannot import name '_prepare_4d_attention_mask_for_sdpa' from 'transformers.modeling_attn_mask_utils' (C:\Users\Rashid\AppData\Local\Programs\Python\Python313\Lib\site-packages\transformers\modeling_attn_mask_utils.py) | Context: {'error_type': 'ImportError'}
+2025-11-15 23:40:13,874 - INFO - Using device: cpu
+2025-11-15 23:40:13,875 - INFO - Loading tokenizer...
+2025-11-15 23:40:13,882 - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-11-15 23:40:14,950 - DEBUG - https://huggingface.co:443 "HEAD /ai4bharat/indictrans2-indic-indic-dist-320M/resolve/main/tokenizer_config.json HTTP/1.1" 200 0
+2025-11-15 23:40:15,191 - DEBUG - https://huggingface.co:443 "HEAD /ai4bharat/indictrans2-indic-indic-dist-320M/resolve/main/tokenization_indictrans.py HTTP/1.1" 200 0
+2025-11-15 23:40:15,560 - DEBUG - https://huggingface.co:443 "GET /api/models/ai4bharat/indictrans2-indic-indic-dist-320M/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-11-15 23:40:16,193 - INFO - Loading model...
+2025-11-15 23:40:16,418 - DEBUG - https://huggingface.co:443 "HEAD /ai4bharat/indictrans2-indic-indic-dist-320M/resolve/main/config.json HTTP/1.1" 200 0
+2025-11-15 23:40:16,640 - DEBUG - https://huggingface.co:443 "HEAD /ai4bharat/indictrans2-indic-indic-dist-320M/resolve/main/configuration_indictrans.py HTTP/1.1" 200 0
+2025-11-15 23:40:17,131 - DEBUG - https://huggingface.co:443 "HEAD /ai4bharat/indictrans2-indic-indic-dist-320M/resolve/main/modeling_indictrans.py HTTP/1.1" 200 0
+2025-11-15 23:40:25,704 - DEBUG - Falling back to TensorFlow client; we recommended you install the Cloud TPU client directly with pip install cloud-tpu-client.
+2025-11-15 23:40:26,715 - DEBUG - Creating converter from 7 to 5
+2025-11-15 23:40:26,716 - DEBUG - Creating converter from 5 to 7
+2025-11-15 23:40:26,716 - DEBUG - Creating converter from 7 to 5
+2025-11-15 23:40:26,716 - DEBUG - Creating converter from 5 to 7
+2025-11-15 23:40:29,138 - DEBUG - matplotlib data path: C:\Users\Rashid\AppData\Local\Programs\Python\Python313\Lib\site-packages\matplotlib\mpl-data
+2025-11-15 23:40:29,144 - DEBUG - CONFIGDIR=C:\Users\Rashid\.matplotlib
+2025-11-15 23:40:29,147 - DEBUG - interactive is False
+2025-11-15 23:40:29,147 - DEBUG - platform is win32
+2025-11-15 23:40:29,196 - DEBUG - CACHEDIR=C:\Users\Rashid\.matplotlib
+2025-11-15 23:40:29,204 - DEBUG - Using fontManager instance from C:\Users\Rashid\.matplotlib\fontlist-v390.json
+2025-11-15 23:40:31,271 - DEBUG - https://huggingface.co:443 "HEAD /ai4bharat/indictrans2-indic-indic-dist-320M/resolve/main/generation_config.json HTTP/1.1" 200 0
+2025-11-15 23:40:31,513 - DEBUG - https://huggingface.co:443 "HEAD /ai4bharat/indictrans2-indic-indic-dist-320M/resolve/main/custom_generate/generate.py HTTP/1.1" 404 0
+2025-11-15 23:40:31,530 - INFO - Loading IndicProcessor...
+2025-11-15 23:40:31,621 - INFO - Model loaded successfully!
+2025-11-15 23:40:33,389 - WARNING - From C:\Users\Rashid\AppData\Local\Programs\Python\Python313\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2025-11-15 23:41:03,597 - INFO - Starting translation for document 0
+2025-11-15 23:41:03,599 - INFO - Structure extraction: 1 paragraphs
+2025-11-15 23:41:03,600 - INFO - Preprocessing paragraph 0...
+2025-11-15 23:41:03,615 - INFO - Tokenizing paragraph 0...
+2025-11-15 23:41:03,627 - INFO - Generating translation for paragraph 0...
+2025-11-15 23:41:15,412 - INFO - Decoding paragraph 0...
+2025-11-15 23:41:15,563 - INFO - Postprocessing paragraph 0...
+2025-11-15 23:41:15,569 - INFO - Paragraph 0: SUCCESS
+2025-11-15 23:41:15,569 - INFO - Structure reconstruction successful
+2025-11-15 23:41:15,571 - INFO - Quality metrics computed
+2025-11-15 23:41:15,572 - INFO - Document 0: Complete
+2025-11-15 23:41:15,575 - INFO - Translation finished
+2025-11-15 23:41:37,365 - INFO - Starting translation for document 0
+2025-11-15 23:41:37,367 - INFO - Structure extraction: 6 paragraphs
+2025-11-15 23:41:37,367 - INFO - Preprocessing paragraph 0...
+2025-11-15 23:41:37,368 - INFO - Tokenizing paragraph 0...
+2025-11-15 23:41:37,370 - INFO - Generating translation for paragraph 0...
+2025-11-15 23:41:38,810 - INFO - Decoding paragraph 0...
+2025-11-15 23:41:38,811 - INFO - Postprocessing paragraph 0...
+2025-11-15 23:41:38,812 - INFO - Paragraph 0: SUCCESS
+2025-11-15 23:41:38,812 - INFO - Paragraph 1: Cache hit
+2025-11-15 23:41:38,813 - INFO - Preprocessing paragraph 2...
+2025-11-15 23:41:38,814 - INFO - Tokenizing paragraph 2...
+2025-11-15 23:41:38,827 - INFO - Generating translation for paragraph 2...
+2025-11-15 23:41:48,334 - INFO - Decoding paragraph 2...
+2025-11-15 23:41:48,338 - INFO - Postprocessing paragraph 2...
+2025-11-15 23:41:48,340 - INFO - Paragraph 2: SUCCESS
+2025-11-15 23:41:48,341 - INFO - Preprocessing paragraph 3...
+2025-11-15 23:41:48,343 - INFO - Tokenizing paragraph 3...
+2025-11-15 23:41:48,362 - INFO - Generating translation for paragraph 3...
+2025-11-15 23:41:55,890 - INFO - Decoding paragraph 3...
+2025-11-15 23:41:55,893 - INFO - Postprocessing paragraph 3...
+2025-11-15 23:41:55,894 - INFO - Paragraph 3: SUCCESS
+2025-11-15 23:41:55,895 - INFO - Preprocessing paragraph 4...
+2025-11-15 23:41:55,895 - INFO - Tokenizing paragraph 4...
+2025-11-15 23:41:55,902 - INFO - Generating translation for paragraph 4...
+2025-11-15 23:42:02,138 - INFO - Decoding paragraph 4...
+2025-11-15 23:42:02,140 - INFO - Postprocessing paragraph 4...
+2025-11-15 23:42:02,141 - INFO - Paragraph 4: SUCCESS
+2025-11-15 23:42:02,142 - INFO - Preprocessing paragraph 5...
+2025-11-15 23:42:02,143 - INFO - Tokenizing paragraph 5...
+2025-11-15 23:42:02,150 - INFO - Generating translation for paragraph 5...
+2025-11-15 23:42:07,576 - INFO - Decoding paragraph 5...
+2025-11-15 23:42:07,577 - INFO - Postprocessing paragraph 5...
+2025-11-15 23:42:07,578 - INFO - Paragraph 5: SUCCESS
+2025-11-15 23:42:07,578 - ERROR - Reconstruction failed: can only concatenate str (not "dict") to str | Context: None
+2025-11-15 23:42:07,578 - ERROR - Document 0: Critical error: sequence item 1: expected str instance, dict found | Context: None
+2025-11-15 23:42:07,579 - INFO - Translation finished
+2025-11-15 23:42:20,604 - INFO - Starting translation for document 0
+2025-11-15 23:42:20,605 - INFO - Structure extraction: 6 paragraphs
+2025-11-15 23:42:20,606 - INFO - Paragraph 0: Cache hit
+2025-11-15 23:42:20,607 - INFO - Paragraph 1: Cache hit
+2025-11-15 23:42:20,608 - INFO - Paragraph 2: Cache hit
+2025-11-15 23:42:20,610 - INFO - Paragraph 3: Cache hit
+2025-11-15 23:42:20,611 - INFO - Paragraph 4: Cache hit
+2025-11-15 23:42:20,612 - INFO - Paragraph 5: Cache hit
+2025-11-15 23:42:20,613 - ERROR - Reconstruction failed: can only concatenate str (not "dict") to str | Context: None
+2025-11-15 23:42:20,614 - ERROR - Document 0: Critical error: sequence item 0: expected str instance, dict found | Context: None
+2025-11-15 23:42:20,617 - INFO - Translation finished
+2025-11-15 23:42:40,255 - INFO - Starting translation for document 0
+2025-11-15 23:42:40,256 - INFO - Structure extraction: 3 paragraphs
+2025-11-15 23:42:40,256 - INFO - Paragraph 0: Cache hit
+2025-11-15 23:42:40,256 - INFO - Paragraph 1: Cache hit
+2025-11-15 23:42:40,257 - INFO - Paragraph 2: Cache hit
+2025-11-15 23:42:40,257 - ERROR - Reconstruction failed: can only concatenate str (not "dict") to str | Context: None
+2025-11-15 23:42:40,257 - ERROR - Document 0: Critical error: sequence item 0: expected str instance, dict found | Context: None
+2025-11-15 23:42:40,258 - INFO - Translation finished
+2025-11-15 23:42:43,953 - INFO - Starting translation for document 0
+2025-11-15 23:42:43,954 - INFO - Structure extraction: 3 paragraphs
+2025-11-15 23:42:43,954 - INFO - Paragraph 0: Cache hit
+2025-11-15 23:42:43,955 - INFO - Paragraph 1: Cache hit
+2025-11-15 23:42:43,955 - INFO - Paragraph 2: Cache hit
+2025-11-15 23:42:43,955 - ERROR - Reconstruction failed: can only concatenate str (not "dict") to str | Context: None
+2025-11-15 23:42:43,956 - ERROR - Document 0: Critical error: sequence item 0: expected str instance, dict found | Context: None
+2025-11-15 23:42:43,957 - INFO - Translation finished
+2025-11-15 23:42:48,302 - INFO - Starting translation for document 0
+2025-11-15 23:42:48,302 - INFO - Structure extraction: 3 paragraphs
+2025-11-15 23:42:48,303 - INFO - Paragraph 0: Cache hit
+2025-11-15 23:42:48,303 - INFO - Paragraph 1: Cache hit
+2025-11-15 23:42:48,303 - INFO - Paragraph 2: Cache hit
+2025-11-15 23:42:48,304 - ERROR - Reconstruction failed: can only concatenate str (not "dict") to str | Context: None
+2025-11-15 23:42:48,304 - ERROR - Document 0: Critical error: sequence item 0: expected str instance, dict found | Context: None
+2025-11-15 23:42:48,305 - INFO - Translation finished
+2025-11-15 23:42:54,737 - INFO - Starting translation for document 0
+2025-11-15 23:42:54,738 - INFO - Structure extraction: 2 paragraphs
+2025-11-15 23:42:54,739 - INFO - Paragraph 0: Cache hit
+2025-11-15 23:42:54,739 - INFO - Preprocessing paragraph 1...
+2025-11-15 23:42:54,740 - INFO - Tokenizing paragraph 1...
+2025-11-15 23:42:54,742 - INFO - Generating translation for paragraph 1...
+2025-11-15 23:43:00,395 - INFO - Decoding paragraph 1...
+2025-11-15 23:43:00,398 - INFO - Postprocessing paragraph 1...
+2025-11-15 23:43:00,399 - INFO - Paragraph 1: SUCCESS
+2025-11-15 23:43:00,399 - ERROR - Reconstruction failed: can only concatenate str (not "dict") to str | Context: None
+2025-11-15 23:43:00,400 - ERROR - Document 0: Critical error: sequence item 0: expected str instance, dict found | Context: None
+2025-11-15 23:43:00,402 - INFO - Translation finished
+2025-11-15 23:43:06,050 - INFO - Starting translation for document 0
+2025-11-15 23:43:06,051 - INFO - Structure extraction: 1 paragraphs
+2025-11-15 23:43:06,051 - INFO - Paragraph 0: Cache hit
+2025-11-15 23:43:06,052 - ERROR - Reconstruction failed: can only concatenate str (not "dict") to str | Context: None
+2025-11-15 23:43:06,052 - ERROR - Document 0: Critical error: sequence item 0: expected str instance, dict found | Context: None
+2025-11-15 23:43:06,053 - INFO - Translation finished
+2025-11-15 23:43:16,416 - INFO - Starting translation for document 0
+2025-11-15 23:43:16,417 - INFO - Structure extraction: 1 paragraphs
+2025-11-15 23:43:16,417 - INFO - Paragraph 0: Cache hit
+2025-11-15 23:43:16,418 - ERROR - Reconstruction failed: can only concatenate str (not "dict") to str | Context: None
+2025-11-15 23:43:16,419 - ERROR - Document 0: Critical error: sequence item 0: expected str instance, dict found | Context: None
+2025-11-15 23:43:16,420 - INFO - Translation finished
+2025-11-15 23:43:25,462 - INFO - Starting translation for document 0
+2025-11-15 23:43:25,463 - INFO - Structure extraction: 1 paragraphs
+2025-11-15 23:43:25,465 - INFO - Paragraph 0: Cache hit
+2025-11-15 23:43:25,466 - ERROR - Reconstruction failed: can only concatenate str (not "dict") to str | Context: None
+2025-11-15 23:43:25,467 - ERROR - Document 0: Critical error: sequence item 0: expected str instance, dict found | Context: None
+2025-11-15 23:43:25,470 - INFO - Translation finished
+2025-11-15 23:43:34,256 - INFO - Starting translation for document 0
+2025-11-15 23:43:34,258 - INFO - Structure extraction: 1 paragraphs
+2025-11-15 23:43:34,259 - INFO - Paragraph 0: Cache hit
+2025-11-15 23:43:34,261 - ERROR - Reconstruction failed: can only concatenate str (not "dict") to str | Context: None
+2025-11-15 23:43:34,261 - ERROR - Document 0: Critical error: sequence item 0: expected str instance, dict found | Context: None
+2025-11-15 23:43:34,262 - INFO - Translation finished
+2025-11-15 23:43:40,358 - INFO - Starting translation for document 0
+2025-11-15 23:43:40,359 - INFO - Structure extraction: 1 paragraphs
+2025-11-15 23:43:40,359 - INFO - Paragraph 0: Cache hit
+2025-11-15 23:43:40,360 - ERROR - Reconstruction failed: can only concatenate str (not "dict") to str | Context: None
+2025-11-15 23:43:40,360 - ERROR - Document 0: Critical error: sequence item 0: expected str instance, dict found | Context: None
+2025-11-15 23:43:40,361 - INFO - Translation finished
+2025-11-15 23:43:47,881 - INFO - Starting translation for document 0
+2025-11-15 23:43:47,883 - INFO - Structure extraction: 3 paragraphs
+2025-11-15 23:43:47,883 - INFO - Preprocessing paragraph 0...
+2025-11-15 23:43:47,886 - INFO - Tokenizing paragraph 0...
+2025-11-15 23:43:47,888 - INFO - Generating translation for paragraph 0...
+2025-11-15 23:43:55,147 - INFO - Decoding paragraph 0...
+2025-11-15 23:43:55,149 - INFO - Postprocessing paragraph 0...
+2025-11-15 23:43:55,150 - INFO - Paragraph 0: SUCCESS
+2025-11-15 23:43:55,150 - INFO - Paragraph 1: Cache hit
+2025-11-15 23:43:55,150 - INFO - Paragraph 2: Cache hit
+2025-11-15 23:43:55,151 - ERROR - Reconstruction failed: can only concatenate str (not "dict") to str | Context: None
+2025-11-15 23:43:55,151 - ERROR - Document 0: Critical error: sequence item 1: expected str instance, dict found | Context: None
+2025-11-15 23:43:55,152 - INFO - Translation finished
+2025-11-15 23:45:41,212 - INFO - Using device: cpu
+2025-11-15 23:45:41,212 - INFO - Loading tokenizer...
+2025-11-15 23:45:41,218 - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-11-15 23:45:42,060 - DEBUG - https://huggingface.co:443 "HEAD /ai4bharat/indictrans2-indic-indic-dist-320M/resolve/main/tokenizer_config.json HTTP/1.1" 200 0
+2025-11-15 23:45:42,284 - DEBUG - https://huggingface.co:443 "HEAD /ai4bharat/indictrans2-indic-indic-dist-320M/resolve/main/tokenization_indictrans.py HTTP/1.1" 200 0
+2025-11-15 23:45:42,586 - DEBUG - https://huggingface.co:443 "GET /api/models/ai4bharat/indictrans2-indic-indic-dist-320M/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-11-15 23:45:42,967 - INFO - Loading model...
+2025-11-15 23:45:43,189 - DEBUG - https://huggingface.co:443 "HEAD /ai4bharat/indictrans2-indic-indic-dist-320M/resolve/main/config.json HTTP/1.1" 200 0
+2025-11-15 23:45:43,424 - DEBUG - https://huggingface.co:443 "HEAD /ai4bharat/indictrans2-indic-indic-dist-320M/resolve/main/configuration_indictrans.py HTTP/1.1" 200 0
+2025-11-15 23:45:43,708 - DEBUG - https://huggingface.co:443 "HEAD /ai4bharat/indictrans2-indic-indic-dist-320M/resolve/main/modeling_indictrans.py HTTP/1.1" 200 0
+2025-11-15 23:45:44,620 - DEBUG - https://huggingface.co:443 "HEAD /ai4bharat/indictrans2-indic-indic-dist-320M/resolve/main/generation_config.json HTTP/1.1" 200 0
+2025-11-15 23:45:44,846 - DEBUG - https://huggingface.co:443 "HEAD /ai4bharat/indictrans2-indic-indic-dist-320M/resolve/main/custom_generate/generate.py HTTP/1.1" 404 0
+2025-11-15 23:45:44,887 - INFO - Loading IndicProcessor...
+2025-11-15 23:45:44,906 - INFO - Model loaded successfully!
+2025-11-15 23:45:55,416 - INFO - Starting translation for document 0
+2025-11-15 23:45:55,416 - INFO - Structure extraction: 3 paragraphs
+2025-11-15 23:45:55,417 - INFO - Preprocessing paragraph 0...
+2025-11-15 23:45:55,423 - INFO - Tokenizing paragraph 0...
+2025-11-15 23:45:55,431 - INFO - Generating translation for paragraph 0...
+2025-11-15 23:45:55,707 - ERROR - Paragraph 0: 'NoneType' object has no attribute 'shape' | Context: {'type': 'AttributeError'}
+2025-11-15 23:45:55,708 - INFO - Preprocessing paragraph 1...
+2025-11-15 23:45:55,709 - INFO - Tokenizing paragraph 1...
+2025-11-15 23:45:55,710 - INFO - Generating translation for paragraph 1...
+2025-11-15 23:45:55,786 - ERROR - Paragraph 1: 'NoneType' object has no attribute 'shape' | Context: {'type': 'AttributeError'}
+2025-11-15 23:45:55,787 - INFO - Preprocessing paragraph 2...
+2025-11-15 23:45:55,787 - INFO - Tokenizing paragraph 2...
+2025-11-15 23:45:55,788 - INFO - Generating translation for paragraph 2...
+2025-11-15 23:45:55,853 - ERROR - Paragraph 2: 'NoneType' object has no attribute 'shape' | Context: {'type': 'AttributeError'}
+2025-11-15 23:45:55,853 - INFO - Structure reconstruction successful
+2025-11-15 23:45:55,853 - INFO - Quality metrics computed
+2025-11-15 23:45:55,854 - INFO - Document 0: Complete
+2025-11-15 23:45:55,855 - INFO - Translation finished
+2025-11-15 23:46:09,571 - INFO - Starting translation for document 0
+2025-11-15 23:46:09,572 - INFO - Structure extraction: 1 paragraphs
+2025-11-15 23:46:09,572 - INFO - Preprocessing paragraph 0...
+2025-11-15 23:46:09,573 - INFO - Tokenizing paragraph 0...
+2025-11-15 23:46:09,576 - INFO - Generating translation for paragraph 0...
+2025-11-15 23:46:09,662 - ERROR - Paragraph 0: 'NoneType' object has no attribute 'shape' | Context: {'type': 'AttributeError'}
+2025-11-15 23:46:09,663 - INFO - Structure reconstruction successful
+2025-11-15 23:46:09,663 - INFO - Quality metrics computed
+2025-11-15 23:46:09,663 - INFO - Document 0: Complete
+2025-11-15 23:46:09,664 - INFO - Translation finished
+2025-11-15 23:50:02,800 - INFO - Using device: cpu
+2025-11-15 23:50:02,801 - INFO - Loading tokenizer...
+2025-11-15 23:50:02,808 - DEBUG - Starting new HTTPS connection (1): huggingface.co:443
+2025-11-15 23:50:03,784 - DEBUG - https://huggingface.co:443 "HEAD /ai4bharat/indictrans2-indic-indic-dist-320M/resolve/main/tokenizer_config.json HTTP/1.1" 200 0
+2025-11-15 23:50:04,036 - DEBUG - https://huggingface.co:443 "HEAD /ai4bharat/indictrans2-indic-indic-dist-320M/resolve/main/tokenization_indictrans.py HTTP/1.1" 200 0
+2025-11-15 23:50:04,324 - DEBUG - https://huggingface.co:443 "GET /api/models/ai4bharat/indictrans2-indic-indic-dist-320M/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-11-15 23:50:04,912 - INFO - Loading model...
+2025-11-15 23:50:05,134 - DEBUG - https://huggingface.co:443 "HEAD /ai4bharat/indictrans2-indic-indic-dist-320M/resolve/main/config.json HTTP/1.1" 200 0
+2025-11-15 23:50:05,377 - DEBUG - https://huggingface.co:443 "HEAD /ai4bharat/indictrans2-indic-indic-dist-320M/resolve/main/configuration_indictrans.py HTTP/1.1" 200 0
+2025-11-15 23:50:05,640 - DEBUG - https://huggingface.co:443 "HEAD /ai4bharat/indictrans2-indic-indic-dist-320M/resolve/main/modeling_indictrans.py HTTP/1.1" 200 0
+2025-11-15 23:50:07,277 - DEBUG - https://huggingface.co:443 "HEAD /ai4bharat/indictrans2-indic-indic-dist-320M/resolve/main/generation_config.json HTTP/1.1" 200 0
+2025-11-15 23:50:07,516 - DEBUG - https://huggingface.co:443 "HEAD /ai4bharat/indictrans2-indic-indic-dist-320M/resolve/main/custom_generate/generate.py HTTP/1.1" 404 0
+2025-11-15 23:50:07,534 - INFO - Loading IndicProcessor...
+2025-11-15 23:50:07,546 - INFO - Model loaded successfully!
+2025-11-15 23:50:32,368 - INFO - Starting translation for document 0
+2025-11-15 23:50:32,370 - INFO - Structure extraction: 1 paragraphs
+2025-11-15 23:50:32,371 - INFO - Preprocessing paragraph 0...
+2025-11-15 23:50:32,377 - INFO - Tokenizing paragraph 0...
+2025-11-15 23:50:32,384 - INFO - Generating translation for paragraph 0...
+2025-11-15 23:50:33,256 - ERROR - Paragraph 0: 'NoneType' object has no attribute 'shape' | Context: {'type': 'AttributeError'}
+2025-11-15 23:50:33,257 - INFO - Structure reconstruction successful
+2025-11-15 23:50:33,257 - INFO - Quality metrics computed
+2025-11-15 23:50:33,257 - INFO - Document 0: Complete
+2025-11-15 23:50:33,258 - INFO - Translation finished
+2025-11-15 23:50:53,016 - INFO - Cache manually cleared
+2025-11-15 23:51:00,167 - INFO - Starting translation for document 0
+2025-11-15 23:51:00,167 - INFO - Structure extraction: 1 paragraphs
+2025-11-15 23:51:00,168 - INFO - Preprocessing paragraph 0...
+2025-11-15 23:51:00,170 - INFO - Tokenizing paragraph 0...
+2025-11-15 23:51:00,172 - INFO - Generating translation for paragraph 0...
+2025-11-15 23:51:00,265 - ERROR - Paragraph 0: 'NoneType' object has no attribute 'shape' | Context: {'type': 'AttributeError'}
+2025-11-15 23:51:00,266 - INFO - Structure reconstruction successful
+2025-11-15 23:51:00,266 - INFO - Quality metrics computed
+2025-11-15 23:51:00,266 - INFO - Document 0: Complete
+2025-11-15 23:51:00,267 - INFO - Translation finished
+2025-11-15 23:52:40,898 - INFO - Starting translation for document 0
+2025-11-15 23:52:40,898 - INFO - Structure extraction: 1 paragraphs
+2025-11-15 23:52:40,899 - INFO - Preprocessing paragraph 0...
+2025-11-15 23:52:40,901 - INFO - Tokenizing paragraph 0...
+2025-11-15 23:52:40,903 - INFO - Generating translation for paragraph 0...
+2025-11-15 23:52:41,026 - ERROR - Paragraph 0: 'NoneType' object has no attribute 'shape' | Context: {'type': 'AttributeError'}
+2025-11-15 23:52:41,027 - INFO - Structure reconstruction successful
+2025-11-15 23:52:41,027 - INFO - Quality metrics computed
+2025-11-15 23:52:41,027 - INFO - Document 0: Complete
+2025-11-15 23:52:41,028 - INFO - Translation finished
+2025-11-15 23:52:54,938 - INFO - Starting translation for document 0
+2025-11-15 23:52:54,939 - INFO - Structure extraction: 1 paragraphs
+2025-11-15 23:52:54,939 - INFO - Preprocessing paragraph 0...
+2025-11-15 23:52:54,942 - INFO - Tokenizing paragraph 0...
+2025-11-15 23:52:54,944 - INFO - Generating translation for paragraph 0...
+2025-11-15 23:52:55,080 - ERROR - Paragraph 0: 'NoneType' object has no attribute 'shape' | Context: {'type': 'AttributeError'}
+2025-11-15 23:52:55,080 - INFO - Structure reconstruction successful
+2025-11-15 23:52:55,080 - INFO - Quality metrics computed
+2025-11-15 23:52:55,081 - INFO - Document 0: Complete
+2025-11-15 23:52:55,081 - INFO - Translation finished
+2025-11-15 23:53:34,579 - DEBUG - Popen(['git', 'version'], cwd=C:\Users\Rashid\OneDrive - iitgn.ac.in\Desktop\nlp-assignment\a3, stdin=None, shell=False, universal_newlines=False)
+2025-11-15 23:53:34,711 - DEBUG - Popen(['git', 'version'], cwd=C:\Users\Rashid\OneDrive - iitgn.ac.in\Desktop\nlp-assignment\a3, stdin=None, shell=False, universal_newlines=False)
+2025-11-15 23:53:34,816 - DEBUG - sys.platform='win32', git_executable='git'
